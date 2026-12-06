@@ -1,7 +1,7 @@
 # Reference-assisted error diagnosis and visual grounding in handwritten mathematics with vision–language models
 
 Supplementary materials for the revised manuscript submitted to *Scientific Reports*.
-Research release: 3 December 2026. Presentation updated: 4 December 2026.
+Research release: 3 December 2026. Presentation updated: 6 December 2026.
 
 ## Materials
 
@@ -54,6 +54,6 @@ they are not duplicated here.
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
-| `Supplementary_Information.pdf` | 356339 | `5e2d9abdcceaf2540507c674dd705e4f5df2d8dc164265af2c5ac40352882031` |
-| `Supplementary_Data.zip` | 31556791 | `72fc4a1c7b4890c827df0925ac9efc70fb270356b8bfef405c92cba81907ff6e` |
-| `Supplementary_Code.zip` | 79152 | `1f51d6eb20780c46e78aa18ec69c7a011bdb53535672d8d5dfa08f1a19582876` |
+| `Supplementary_Information.pdf` | 354864 | `06087c9245155a8d29f7f8cfc8be956eaa9bb9774a5afb1f33c4d1c5bb751a7a` |
+| `Supplementary_Data.zip` | 31983042 | `f2dc19601b666446632b6d3b76c545d31da2a291b46975e3d305fce3a46742a2` |
+| `Supplementary_Code.zip` | 79105 | `89e221b92e54265a332b221edfd24bc2abd11254c649ec725708c25a17398bc0` |
